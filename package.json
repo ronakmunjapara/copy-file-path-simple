@@ -1,0 +1,54 @@
+{
+  "name": "copy-file-path-simple",
+  "displayName": "Copy File Path - Quick Path Copy for VS Code",
+  "description": "Instantly copy absolute/relative file paths with a keyboard shortcut (Ctrl+Shift+Alt+C). No right-click needed!",
+  "version": "1.0.3",
+  "publisher": "RonakMunjapara",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": ["Other", "Snippets", "Linters"],
+  "keywords": [
+    "copy path",
+    "file path",
+    "absolute path",
+    "relative path",
+    "keyboard shortcut",
+    "clipboard",
+    "developer tools",
+    "vscode extension",
+    "file system",
+    "path copy"
+  ],
+  "activationEvents": [
+    "onCommand:copy-file-path-simple.copy"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "copy-file-path-simple.copy",
+        "title": "Copy File Path: Absolute Path",
+        "category": "File Path"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "copy-file-path-simple.copy",
+        "key": "ctrl+shift+alt+c",
+        "mac": "cmd+shift+option+c",
+        "when": "editorTextFocus"
+      }
+    ]
+  },
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ronakmunjapara/copy-file-path-simple"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/ronakmunjapara/copy-file-path-simple/issues"
+  },
+  "homepage": "https://github.com/ronakmunjapara/copy-file-path-simple#readme"
+}
